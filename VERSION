@@ -1,0 +1,24 @@
+{
+  "frida_version": "17.9.10",
+  "aligned_at": "2026-05-17",
+  "source": [
+    "https://frida.re/docs/",
+    "https://github.com/frida/frida/releases"
+  ],
+  "tested_on": {
+    "host": "Windows 11, uv 0.11.14, Python 3.14.5, frida-tools 14.8.2, frida 17.9.10, Node 24.15.0",
+    "device": "Pixel 9 / LineageOS / Android 16 / arm64-v8a / APatch root, frida-server 17.8.2"
+  },
+  "tested_real_device_cases": [
+    "C0 uv venv install",
+    "C1 frida-ps -U",
+    "C2 frida-ps -U -a",
+    "C3 attach + Interceptor.attach libc!openat",
+    "C4 spawn + Java.performNow + Activity.onCreate",
+    "C5 rpc.exports"
+  ],
+  "known_compat": {
+    "host_server_cross_minor": "17.9.x host ↔ 17.8.x server OK (verified)",
+    "host_server_cross_major": "untested (refuse mix; bump both)"
+  }
+}
